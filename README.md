@@ -56,6 +56,7 @@
 ### Unikernel-like
 - [Drawbridge](https://www.microsoft.com/en-us/research/project/drawbridge) - Research prototype platform from Microsoft.
 - [Graphene](https://github.com/oscarlab/graphene) - Library OS optimized for Intel SGX.
+- [Sieveplate](https://github.com/ssmurfgg04-gif/sieveplate) - Bootable single-purpose OS image: Arch kernel plus a static Rust PID 1 running a persistent cell runtime, where actors sleep at near zero idle cost and wake on message.
 
 
 ## Tools
